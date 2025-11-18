@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1 class="title-animated">💖 Pensando en ti 💖</h1>
+
+  <!-- Carrusel mejorado -->
+  <div class="carousel">
+    <video class="carousel-item active" autoplay muted loop playsinline>
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+    <img class="carousel-item" src="img 01.jpeg" alt="Recuerdo especial">
+    
+    <video class="carousel-item" muted loop playsinline>
+      <source src="video02.mp4" type="video/mp4">
+    </video>
+     <video class="carousel-item" muted loop playsinline>
+      <source src="video03.mp4" type="video/mp4">
+    </video>
+    <button class="carousel-btn" id="prev" aria-label="Anterior">&#10094;</button>
+    <button class="carousel-btn" id="next" aria-label="Siguiente">&#10095;</button>
+    
+    <!-- Indicadores -->
+    <div class="carousel-indicators"></div>
+  </div>
+
+  <!-- Mensajes con animación -->
+  <div id="mensajes" class="mensaje-container"></div>
+
+  <!-- Contador de días (opcional) -->
+  <div class="contador">
+    <p>Días pensando en ti: <span id="dias">0</span></p>
+  </div>
+
+  <!-- Botones interactivos -->
+  <div class="botones-container">
+    <button id="boton" class="btn-principal">Hazme click 💖</button>
+    <button id="btnSorpresa" class="btn-secundario">Sorpresa 🎁</button>
+  </div>
+
+  <!-- Corazones flotantes -->
+  <canvas id="corazones"></canvas>
+
+  <!-- Confeti -->
+  <canvas id="confeti"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
